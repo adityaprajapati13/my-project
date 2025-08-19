@@ -1,1 +1,1 @@
-# my-project
+# student-management-system
